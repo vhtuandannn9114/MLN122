@@ -46,17 +46,6 @@ export default function ConclusionPage() {
           </div>
         </div>
       </div>
-
-      <div className="mt-6 rounded-2xl border border-white/10 bg-white/5 p-5">
-        <h3 className="text-lg font-semibold">Ghi chú khi thuyết trình</h3>
-        <p className="mt-2 text-white/80 leading-relaxed">
-          Khi trình bày, bạn có thể mở giáo trình ở phần xây dựng nền kinh tế độc lập, tự chủ (khoảng tr. 266–268) và
-          trích dẫn 1 câu then chốt để tăng độ thuyết phục với giảng viên.
-        </p>
-        <p className="mt-3 text-xs text-white/60">
-          (Bạn tự chép đúng nguyên văn theo bản giáo trình bạn đang dùng để tránh sai chữ.)
-        </p>
-      </div>
     </SlideShell>
   );
 }
