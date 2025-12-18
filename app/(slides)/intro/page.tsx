@@ -23,7 +23,7 @@ export default function IntroPage() {
         </div>
 
         <div className="kpi md:col-span-2">
-          <p className="text-sm text-white/70">Đối chiếu giáo trình (tr. 260)</p>
+          <p className="text-sm text-white/70">Đối chiếu giáo trình</p>
           <p className="mt-2 text-white/85 leading-relaxed">
             Hội nhập kinh tế quốc tế là <b>tất yếu khách quan</b>. Nền kinh tế quốc gia gắn kết với khu vực và thế giới,
             tạo ra sự <b>tùy thuộc lẫn nhau</b> về vốn, công nghệ, thị trường và lao động.

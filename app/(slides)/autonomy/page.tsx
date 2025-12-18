@@ -15,7 +15,7 @@ export default function AutonomyPage() {
     >
       <div className="grid gap-5 md:grid-cols-2">
         <div className="rounded-2xl border border-white/10 bg-white/5 p-5">
-          <h3 className="text-lg font-semibold">a) Nhận thức biện chứng (tr. 263–264)</h3>
+          <h3 className="text-lg font-semibold">a) Nhận thức biện chứng</h3>
           <p className="mt-2 text-white/80 leading-relaxed">
             Giáo trình nhấn mạnh: <b>Hội nhập</b> và <b>Độc lập, tự chủ</b> là quan hệ biện chứng, không triệt tiêu
             nhau.
@@ -42,14 +42,14 @@ export default function AutonomyPage() {
 
           <div className="mt-4 grid gap-3">
             <div className="rounded-xl border border-white/10 bg-white/5 p-4">
-              <p className="font-semibold">Hoàn thiện thể chế (tr. 265–266)</p>
+              <p className="font-semibold">Hoàn thiện thể chế</p>
               <p className="mt-1 text-white/80">
                 Xây dựng hành lang pháp lý rõ ràng để bảo vệ lợi ích quốc gia khi mở cửa.
               </p>
             </div>
 
             <div className="rounded-xl border border-white/10 bg-white/5 p-4">
-              <p className="font-semibold">Nâng cao năng lực cạnh tranh (tr. 266)</p>
+              <p className="font-semibold">Nâng cao năng lực cạnh tranh</p>
               <ul className="mt-1 text-white/80 space-y-1">
                 <li>• Đào tạo nhân lực chất lượng cao → làm chủ công nghệ</li>
                 <li>• Phát triển doanh nghiệp dân tộc → đối trọng với doanh nghiệp FDI</li>
@@ -57,7 +57,7 @@ export default function AutonomyPage() {
             </div>
 
             <div className="rounded-xl border border-white/10 bg-white/5 p-4">
-              <p className="font-semibold">Kết hợp nội lực & ngoại lực (tr. 267)</p>
+              <p className="font-semibold">Kết hợp nội lực & ngoại lực</p>
               <p className="mt-1 text-white/80">
                 <b>Nội lực là quyết định</b>, ngoại lực là quan trọng. Dùng FDI để kích thích doanh nghiệp nội phát
                 triển, tránh “mong manh” biên giới kinh tế.

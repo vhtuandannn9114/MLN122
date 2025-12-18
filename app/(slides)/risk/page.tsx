@@ -23,7 +23,7 @@ export default function RiskPage() {
         </div>
 
         <div className="kpi md:col-span-1">
-          <p className="text-sm text-white/70">a) Cạnh tranh & nguy cơ bị thâu tóm (tr. 260–261)</p>
+          <p className="text-sm text-white/70">a) Cạnh tranh & nguy cơ bị thâu tóm</p>
           <p className="mt-2 text-white/85 leading-relaxed">
             Hội nhập làm gia tăng cạnh tranh gay gắt. DN trong nước có thể “thua ngay trên sân nhà”. Khi “biên giới
             cứng” giảm, ai nắm hệ thống phân phối sẽ nắm “biên giới mềm” thị trường.
@@ -34,7 +34,7 @@ export default function RiskPage() {
         </div>
 
         <div className="kpi md:col-span-1">
-          <p className="text-sm text-white/70">b) “Bãi thải” & lệ thuộc công nghệ (tr. 261)</p>
+          <p className="text-sm text-white/70">b) “Bãi thải” & lệ thuộc công nghệ</p>
           <p className="mt-2 text-white/85 leading-relaxed">
             Nguy cơ tiếp nhận công nghệ lạc hậu, phụ thuộc vốn và công nghệ từ nước ngoài. Nếu chỉ gia công (dệt may,
             lắp ráp) mà không nắm <b>công nghệ lõi</b>, ta lệ thuộc chuỗi cung ứng.

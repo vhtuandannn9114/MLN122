@@ -31,12 +31,12 @@ export default function SlideShell({
         <div className="panel rounded-2xl p-5 md:p-6">
           <div className="flex flex-col gap-4 md:flex-row md:items-start md:justify-between">
             <div className="min-w-0">
-              <div className="flex flex-wrap items-center gap-2">
+              {/* <div className="flex flex-wrap items-center gap-2">
                 <span className="badge">Kinh tế Chính trị Mác – Lênin (2021)</span>
                 <span className="badge">tr. 260–268</span>
                 <span className="badge">{chipLeft}</span>
                 <span className="badge">{chipRight}</span>
-              </div>
+              </div> */}
 
               <h1 className="title mt-4">
                 {title}{" "}
