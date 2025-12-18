@@ -40,9 +40,9 @@ export default function SlideShell({
 
               <h1 className="title mt-4">
                 {title}{" "}
-                <span className="text-white/45 text-base font-medium">
+                {/* <span className="text-white/45 text-base font-medium">
                   ({index + 1}/{total})
-                </span>
+                </span> */}
               </h1>
 
               <p className="subtitle mt-2 max-w-3xl">{subtitle}</p>
